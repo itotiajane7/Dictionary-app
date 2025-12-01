@@ -17,6 +17,8 @@ const WordCard: React.FC = () => {
     if (audioUrl) new Audio(audioUrl).play();
   };
 
+  playAudio();
+
   return (
     <div style={{ marginTop: "20px", textAlign: "left", maxWidth: "600px", margin: "20px auto" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
